@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">truham_SokogardenApp</string>
+
+
+    <string name="about">
+        Welcome to our e-commerce, a simple and user-friendly platform designed to make online shopping easier and accesible to everyone
+        user can quickly sign up to create an account, securely sign in, and browse a wide range of products with detailed description.
+        Our seamless checkout process allows customers to pay conviniently pay through M-pesa
+    </string>
+</resources>
+

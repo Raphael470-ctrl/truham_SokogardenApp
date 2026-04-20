@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="#000"
+    android:layout_height="match_parent"
+    tools:context=".Signin">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SignIn"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-condensed-medium"
+        android:layout_marginTop="10dp"
+        android:padding="12dp"
+        android:textColor="#17E2B3"
+        android:textAppearance="@dimen/cardview_default_elevation"
+        android:textAlignment="center">
+    </TextView>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/email"
+        android:hint="Enter Email"
+        android:layout_margin="10dp"
+        android:padding="12dp"
+        android:textColorHighlight="#000"
+        android:inputType="textEmailAddress"
+        android:background="#E4D4D4"
+        android:textColor="#000"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/password"
+        android:layout_margin="10dp"
+        android:padding="12dp"
+        android:textColorHighlight="#000"
+        android:hint="Enter Password"
+        android:background="#E4D4D4"
+        android:inputType="textPassword"/>
+
+    <Button
+        android:id="@+id/SignIn"
+        android:layout_width="163dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="150dp"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#17E2B3"
+        android:fontFamily="sans-serif-medium"
+        android:padding="12dp"
+        android:text="Sign In"
+        android:textColor="#000"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
